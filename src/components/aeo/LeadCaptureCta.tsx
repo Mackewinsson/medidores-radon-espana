@@ -71,7 +71,7 @@ export function LeadCaptureCta() {
   return (
     <section
       id="presupuesto"
-      className="my-12 rounded-2xl border border-[var(--theme-border)] bg-[var(--theme-surface)] p-6 shadow-sm"
+      className="my-12 scroll-mt-20 rounded-2xl border border-[var(--theme-border)] bg-[var(--theme-surface)] p-5 sm:p-6 shadow-sm"
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-xl font-bold text-[var(--theme-text)]">{monetization.ctaTitle}</h2>
@@ -99,11 +99,12 @@ export function LeadCaptureCta() {
             <input
               id="lead-name"
               type="text"
+              autoComplete="name"
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ej. Laura"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -117,11 +118,13 @@ export function LeadCaptureCta() {
             <input
               id="lead-phone"
               type="tel"
+              autoComplete="tel"
+              inputMode="tel"
               required
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="600 000 000"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -136,7 +139,7 @@ export function LeadCaptureCta() {
               id="lead-city"
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
             >
               {areaServed.map((area) => (
                 <option key={area} value={area}>
@@ -160,18 +163,18 @@ export function LeadCaptureCta() {
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               placeholder="Ej. Sótano 85 m², lectura 420 Bq/m³ o informe CTE HS6"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2.5 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
-          <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-1">
-            <p className="text-xs text-[var(--theme-muted)]">
-              Sin spam · Comparativa independiente · Asesoramiento en Bq/m³ y CTE DB HS6
+          <div className="sm:col-span-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pt-1">
+            <p className="text-xs text-[var(--theme-muted)] leading-relaxed">
+              Sin spam ni compromiso · Comparativa independiente · Asesoramiento en Bq/m³ y CTE DB HS6
             </p>
             <button
               type="submit"
               disabled={status === "sending"}
-              className="rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
+              className="min-h-[44px] w-full sm:w-auto rounded-xl bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-extrabold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50 shrink-0"
             >
               {status === "sending" ? "Enviando..." : monetization.ctaButtonText}
             </button>

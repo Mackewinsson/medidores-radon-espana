@@ -6,9 +6,9 @@ interface ComparisonTableProps {
 
 export function ComparisonTable({ table }: ComparisonTableProps) {
   return (
-    <section className="my-8">
-      <div className="overflow-x-auto rounded-xl border border-[var(--theme-border)] bg-[var(--theme-surface)] shadow-xs">
-        <table className="min-w-full border-collapse text-left text-sm">
+    <section id="comparativa" className="my-8 max-w-full scroll-mt-20">
+      <div className="w-full max-w-full overflow-x-auto overscroll-x-contain rounded-xl border border-[var(--theme-border)] bg-[var(--theme-surface)] shadow-xs">
+        <table className="w-full min-w-[640px] border-collapse text-left text-sm">
           <caption className="border-b border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-4 py-3 text-left text-base font-semibold text-[var(--theme-text)]">
             {table.caption}
           </caption>
