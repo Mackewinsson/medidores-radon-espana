@@ -7,7 +7,7 @@ export interface CalculatorOption {
   disclaimer: string;
 }
 
-const siteUrl = (process.env.SITE_URL || "https://medidoresradon.es").replace(/\/+$/, "");
+const siteUrl = (process.env.SITE_URL || "https://medidoresradon.com").replace(/\/+$/, "");
 
 export const nicheConfig = {
   brandName: "MedidoresRadón España",
