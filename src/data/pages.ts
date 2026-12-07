@@ -1605,6 +1605,399 @@ export const nichePages: NichePageData[] = [
       "zonas/madrid",
     ],
   },
+  {
+    slug: "blog/gas-radon-en-andalucia-malaga-y-espana-mapa",
+    title: "Gas radón en Andalucía, Málaga y España: mapa CSN Zona I y II y dónde hay más",
+    metaDescription:
+      "Dónde hay más gas radón en España: análisis de Galicia, Madrid, Extremadura, Castilla y León, Andalucía y Málaga según las Zonas I y II del CSN y CTE DB HS6.",
+    kicker: "Blog Técnico · Mapa CSN en Andalucía, Málaga y España",
+    h1: "Gas radón en Andalucía, Málaga y España: dónde hay más y mapa CSN Zona I y II",
+    keyMetricBadge: "Galicia > 70 % Zona II · Andalucía & Málaga por comarcas",
+    directAnswer:
+      "En España, el gas radón se concentra principalmente en Galicia, Sierra de Madrid, Extremadura y Castilla y León (Zona II del CSN), aunque en Andalucía existen áreas con niveles relevantes en la Sierra Norte de Sevilla, Córdoba, Jaén y macizos graníticos o metamórficos de Málaga. Mientras la media española ronda 50–80 Bq/m³, las zonas de riesgo superan los 300 Bq/m³ y exigen medición directa.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Gas radón en Andalucía, Málaga y España", href: "/blog/gas-radon-en-andalucia-malaga-y-espana-mapa/" },
+    ],
+    showCalculator: true,
+    comparisonTable: {
+      caption: "Distribución del gas radón en España por comunidades y clasificación CSN / CTE DB HS6",
+      headers: [
+        "Comunidad / Área",
+        "Clasificación CSN predominante",
+        "Geología principal",
+        "Riesgo en vivienda y recomendación",
+      ],
+      rows: [
+        {
+          cells: [
+            "Galicia (A Coruña, Pontevedra, Ourense, Lugo)",
+            "Zona II mayoritaria (> 70 % municipios)",
+            "Batolito granítico y esquistos ricos en uranio",
+            "Muy alto (> 300–1.000 Bq/m³): medir planta baja/sótano obligatorio",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Sierra de Madrid, Extremadura y Castilla y León oeste",
+            "Zona II y Zona I",
+            "Granitos del Sistema Central y penillanura cacereña",
+            "Alto en Ávila, Salamanca, Cáceres, Zamora y noroeste de Madrid",
+          ],
+        },
+        {
+          cells: [
+            "Andalucía (Sierra Norte Sevilla, Córdoba, Jaén)",
+            "Zona I y Zona II puntual",
+            "Batolito de Los Pedroches y Sierra Morena",
+            "Moderado-alto en plantas bajas antiguas y sótanos sin cámara",
+          ],
+        },
+        {
+          cells: [
+            "Málaga y Costa del Sol (Ronda, Axarquía, interior)",
+            "Fuera de anexo / Zona I puntual en serranías",
+            "Calizas en litoral; filitas, gneises y macizos en interior",
+            "Bajo en costa sedimentaria; aconsejable cribado en sótanos de interior",
+          ],
+        },
+      ],
+      footnote:
+        "Fuente: Mapa de potencial de radón del Consejo de Seguridad Nuclear (CSN) y Apéndice B del CTE DB HS6.",
+    },
+    sections: [
+      {
+        heading: "Dónde hay más gas radón en España: Galicia, Madrid, Extremadura y Castilla y León",
+        paragraphs: [
+          "La distribución del gas radón en España sigue de forma directa el mapa geológico de suelos graníticos y rocas metamórficas ricas en uranio-238 y radio-226. Por esa razón, Galicia encabeza el mapa nacional con más del 70 % de sus municipios catalogados en Zona II del CTE DB HS6, seguida por áreas extensas de Extremadura (Cáceres y norte de Badajoz), el oeste de Castilla y León (Salamanca, Ávila, Zamora, León y Segovia) y la Sierra Noroeste de la Comunidad de Madrid.",
+          "En los municipios clasificados en Zona II, más del 10 % de las viviendas evaluadas por el CSN superan el nivel de referencia de 300 Bq/m³ en planta baja, y en edificaciones sobre roca fisurada o con sótanos habitados no es extraño encontrar mediciones entre 500 y 1.500 Bq/m³.",
+        ],
+        bullets: [
+          "Galicia: alta incidencia tanto en ciudades costeras (Vigo, Pontevedra, A Coruña) como en el interior (Ourense, Santiago, Lugo).",
+          "Madrid y Sistema Central: riesgo concentrado en la sierra granítica (Torrelodones, Galapagar, El Escorial, Collado Villalba) frente a niveles bajos en el corredor del Henares o sur arcilloso.",
+          "Extremadura y Castilla y León: especial atención en bodegas, sótanos y casas de piedra rehabilitadas con ventanas herméticas.",
+        ],
+      },
+      {
+        heading: "Gas radón en Andalucía: del batolito de Los Pedroches a Sierra Morena",
+        paragraphs: [
+          "Aunque en el imaginario popular se asocia el radón únicamente al norte peninsular, el mapa del CSN identifica en Andalucía numerosas cuadrículas en Zona I y municipios con potencial elevado a lo largo de Sierra Morena. El foco geológico principal se encuentra en el batolito granítico de Los Pedroches (Córdoba), la Sierra Norte de Sevilla y comarcas del norte de Jaén (Linares, La Carolina, Andújar).",
+          "En el resto de Andalucía —como el valle del Guadalquivir o la campiña—, los suelos aluviales y arcillosos emanan menos gas radón de media, aunque siempre conviene comprobar edificaciones en contacto directo con el terreno si se habilitan semisótanos como dormitorios o despachos.",
+        ],
+        bullets: [
+          "Córdoba y Jaén norte presentan los municipios andaluces con mayor presencia de suelos graníticos en el Apéndice B del CTE.",
+          "En Sevilla provincia destacan áreas de la Sierra Norte (Cazalla, Constantina, Guadalcanal) frente al bajo riesgo de la capital sobre sedimentos.",
+          "En Andalucía oriental (Granada y Almería) aparecen focos puntuales ligados a complejos metamórficos de Sierra Nevada y Filabres.",
+        ],
+      },
+      {
+        heading: "Gas radón en Málaga: situación real en la costa frente a las zonas de interior",
+        paragraphs: [
+          "La consulta sobre gas radón en Málaga ha crecido por el auge de chalets con sótano habitable y reformas de eficiencia energética en la Costa del Sol. En términos generales, la franja litoral urbana (Málaga capital, Marbella, Fuengirola, Torremolinos) se asienta mayoritariamente sobre sedimentos cuaternarios, calizas y peridotitas con potencial de radón bajo o moderado-bajo según el CSN.",
+          "Sin embargo, en zonas de interior, la Serranía de Ronda, la Axarquía y laderas sobre esquistos, pizarras, filitas o granitos locales pueden registrarse acumulaciones en sótanos poco ventilados. Dado que un medidor digital doméstico cuesta entre 150 y 300 € (o un kit CR-39 entre 40 y 90 €), medir directamente la vivienda resulta mucho más fiable que suponer el dato por provincia.",
+        ],
+        bullets: [
+          "Sótanos convertidos en apartamentos o salas de cine en la Costa del Sol pueden acumular radón si carecen de ventilación mecánica.",
+          "Los centros de trabajo en planta baja o bajo rasante deben verificar si el término municipal figura en la Instrucción IS-47 del CSN.",
+          "Si una lectura supera los 300 Bq/m³, la despresurización bajo solera o ventilación controlada resuelve el problema en 1–2 días de obra.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Dónde hay más gas radón en España según el CSN?",
+        answer:
+          "Las concentraciones más altas se registran en Galicia, el oeste de Castilla y León (Salamanca, Ávila, Zamora), Extremadura (especialmente Cáceres) y la Sierra Noroeste de Madrid, todas ellas zonas con abundante subsuelo granítico catalogadas mayoritariamente como Zona II en el CTE DB HS6.",
+      },
+      {
+        question: "¿Hay gas radón en Andalucía y en Málaga?",
+        answer:
+          "Sí, aunque de forma más localizada que en Galicia. En Andalucía los niveles más significativos aparecen en Sierra Morena (norte de Córdoba, Jaén y Sierra Norte de Sevilla) y de manera puntual en comarcas metamórficas o de interior en Málaga, Granada y Almería.",
+      },
+      {
+        question: "¿Por qué Galicia tiene tantos municipios en Zona II de radón?",
+        answer:
+          "Porque gran parte del territorio gallego descansa sobre macizos graníticos ricos en uranio natural muy fracturados en superficie, lo que facilita que el gas radón ascienda con rapidez hacia las cimentaciones y sótanos de las viviendas.",
+      },
+      {
+        question: "¿Necesito medir en casa si vivo en Málaga o en una zona de riesgo moderado (Zona I)?",
+        answer:
+          "Es recomendable si habitas una planta baja, un chalet sobre terreno natural o un sótano reformado con ventanas herméticas. La geología local y los rellenos de grava bajo la solera pueden generar valores superiores a 100–300 Bq/m³ incluso fuera de las provincias con mayor riesgo estadístico.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/mapa-radon-espana-municipios-zona-1-y-zona-2",
+      "zonas/galicia",
+      "zonas/madrid",
+    ],
+  },
+  {
+    slug: "blog/cuanto-cuesta-medidor-de-radon-y-medicion-homologada",
+    title: "Cuánto cuesta un medidor de radón y una medición homologada en España (2026)",
+    metaDescription:
+      "Precios reales en España: medidor digital de radón (150–300 €), kits pasivos CR-39 de laboratorio (40–90 €), auditoría homologada ENAC y cuándo es obligatorio medir.",
+    kicker: "Blog Técnico · Precios y Medición Homologada",
+    h1: "Cuánto cuesta un medidor de radón en España y cómo medirlo en vivienda o empresa",
+    keyMetricBadge: "Digital: 150–300 € · Kit CR-39: 40–90 € · ENAC: 290–950 €",
+    directAnswer:
+      "Un medidor digital doméstico de radón cuesta entre 150 y 300 € en España, mientras que un kit pasivo CR-39 enviado a laboratorio sale entre 40 y 90 € por punto para uso particular. Si necesitas una medición homologada ENAC para obra nueva o empresa (RD 1029/2022), el servicio completo asciende a 85–150 € por detector o 290–950 € por auditoría laboral certificada.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Cuánto cuesta un medidor de radón", href: "/blog/cuanto-cuesta-medidor-de-radon-y-medicion-homologada/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Suministro de medidores de radón y auditorías homologadas ENAC en España",
+      description:
+        "Comparativa de detectores electrónicos continuos, kits CR-39 con análisis en laboratorio acreditado ISO/IEC 17025 e informes válidos para RD 1029/2022 y CTE DB HS6.",
+      lowPrice: 40,
+      highPrice: 950,
+      priceCurrency: "EUR",
+      unitText: "kit o auditoría",
+      areaServed: ["Galicia", "Madrid Sierra", "Extremadura", "Castilla y León", "Cataluña", "Andalucía"],
+    },
+    comparisonTable: {
+      caption: "Comparativa de precios reales en España: medidor digital vs kit CR-39 vs auditoría laboral",
+      headers: [
+        "Opción de medición",
+        "Precio en España (€)",
+        "Duración mínima de ensayo",
+        "¿Sirve para obligación legal?",
+        "Para quién es ideal",
+      ],
+      rows: [
+        {
+          cells: [
+            "Kit pasivo CR-39 particular (1–2 detectores + lab)",
+            "40 – 90 € / detector",
+            "3 meses (90 días)",
+            "Solo si incluye cadena de custodia ENAC",
+            "Viviendas particulares para conocer la media estacional",
+          ],
+        },
+        {
+          cells: [
+            "Medidor digital doméstico (Airthings, EcoQube, RadonEye)",
+            "150 – 300 € (pago único)",
+            "7 a 30 días continuos",
+            "No (uso orientativo/seguimiento)",
+            "Familias que quieren lectura en tiempo real y ver efecto al ventilar",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Campaña acreditada vivienda / CTE DB HS6 (2–3 puntos)",
+            "170 – 350 € (85–150 €/pto)",
+            "3 meses en temporada fría",
+            "Sí (informe ISO/IEC 17025)",
+            "Certificación post-mitigación o licencia de obra nueva",
+          ],
+        },
+        {
+          cells: [
+            "Auditoría homologada centro de trabajo (RD 1029/2022)",
+            "290 – 950 € según m²",
+            "3 meses (octubre–mayo)",
+            "Sí (válido Inspección de Trabajo / CSN)",
+            "Oficinas, comercios, colegios y bodegas en Zona I/II o bajo rasante",
+          ],
+        },
+      ],
+      footnote:
+        "Desconfía de supuestos detectores multifunción de 30–60 € que miden CO₂ o TVOC: no contienen cámara alfa ni detectan radón-222.",
+    },
+    sections: [
+      {
+        heading: "Cuánto cuesta un medidor de radón doméstico frente a los kits de laboratorio CR-39",
+        paragraphs: [
+          "Si buscas controlar tu vivienda de forma continua, el rango realista de un medidor digital fiable en España va de 150 a 300 €. Modelos contrastados como Airthings Corentium Home (179–209 €), Ecosense EcoQube (189–229 €), RadonEye RD200 (195–249 €) o Airthings View Plus (279–319 €) ofrecen lectura en Bq/m³ sin suscripciones mensuales y detectan enseguida si sube la concentración al encender la calefacción o cerrar persianas.",
+          "Por el contrario, si solo necesitas saber la media trimestral exacta al menor coste posible, un kit pasivo de trazas nucleares CR-39 con análisis en laboratorio incluido cuesta entre 40 y 90 € por unidad en packs domésticos. Se colocan durante 90 días y se envían por correo para recibir el resultado medio en Bq/m³.",
+        ],
+        bullets: [
+          "No compres sensores genéricos de calidad del aire por menos de 100 €: ningún equipo electrónico real de radón cuesta 35 €.",
+          "El medidor digital se amortiza si vas a comparar varias habitaciones, prestarlo a familiares o verificar obras de mitigación.",
+          "En viviendas con dos plantas habitadas en contacto con el terreno se recomienda colocar al menos 2 detectores pasivos.",
+        ],
+      },
+      {
+        heading: "Cómo medir el gas radón en una vivienda paso a paso sin falsos resultados",
+        paragraphs: [
+          "La concentración de radón cambia hasta cinco veces entre el día y la noche o entre julio y enero. Para obtener un dato fiable en una vivienda, coloca el medidor o detector en las estancias de mayor permanencia situadas en planta baja, semisótano o sótano (dormitorio principal y salón), nunca dentro de cuartos de baño, cocinas con campana extractora ni al lado de una ventana abierta.",
+          "Sitúa el equipo a una altura aproximada de entre 1 y 1,5 metros sobre el suelo, separado al menos 30–50 cm de paredes exteriores y fuentes de calor o corrientes directas. Mantén los hábitos normales de ventilación de invierno durante la prueba.",
+        ],
+        bullets: [
+          "Época óptima: entre octubre y abril, cuando las ventanas pasan más horas cerradas y el efecto chimenea es mayor.",
+          "Duración mínima orientativa con medidor digital: al menos 7 días para cribado inicial y 30 días para media robusta.",
+          "Si el resultado supera 100 Bq/m³ (umbral OMS) o 300 Bq/m³ (límite español), amplía la medición o confirma con laboratorio acreditado.",
+        ],
+      },
+      {
+        heading: "Cuándo es obligatorio medir el radón por ley en España y cuánto cuesta la auditoría",
+        paragraphs: [
+          "En viviendas particulares existentes no existe hoy una multa por no medir, aunque el Código Técnico de la Edificación (CTE DB HS6) sí obliga desde 2020 a proyectar soluciones constructivas antirradón en obra nueva y grandes rehabilitaciones ubicadas en municipios de Zona I y Zona II.",
+          "En cambio, para empresas, administraciones y locales con trabajadores sí es obligatorio medir el gas radón conforme al Real Decreto 1029/2022 y la Instrucción IS-47 del CSN en dos supuestos: todos los centros de trabajo situados en planta baja o bajo rasante dentro de términos municipales de actuación prioritaria (Zona II), y cualquier puesto de trabajo subterráneo en toda España (bodegas, garajes con personal, túneles, archivos o almacenes en sótano).",
+        ],
+        bullets: [
+          "Una auditoría laboral acreditada ISO/IEC 17025 para un local o pyme de 2 a 6 puntos de muestreo cuesta entre 290 y 950 € llave en mano.",
+          "La medición oficial exige detectores pasivos colocados por técnico o bajo protocolo con cadena de custodia durante al menos 3 meses.",
+          "Superar los 300 Bq/m³ de promedio anual en un centro de trabajo obliga a implantar medidas correctoras y reevaluar.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Cuánto cuesta un medidor de radón fiable para casa?",
+        answer:
+          "Un medidor digital continuo con cámara de ionización o espectrometría alfa fiable cuesta entre 150 y 300 € en España. Si prefieres un método puntual de un solo uso, un kit pasivo CR-39 enviado a laboratorio cuesta entre 40 y 90 € por estancia.",
+      },
+      {
+        question: "¿Es obligatorio medir el gas radón en España?",
+        answer:
+          "Es obligatorio por ley (RD 1029/2022 e IS-47) en centros de trabajo situados en planta baja o bajo rasante dentro de municipios de actuación prioritaria (Zona II) y en lugares de trabajo subterráneos de todo el país. En viviendas existentes es voluntario pero muy recomendable en zonas de riesgo, mientras que en obra nueva aplica el CTE DB HS6.",
+      },
+      {
+        question: "¿Sirve un medidor digital de 200 € para cumplir con una inspección o licencia?",
+        answer:
+          "No. Los medidores digitales domésticos son herramientas excelentes para diagnóstico rápido y control continuo, pero el CTE DB HS6 y el RD 1029/2022 exigen ensayos integrados de al menos 3 meses realizados con detectores pasivos analizados por un laboratorio acreditado bajo la norma ISO/IEC 17025 (ENAC).",
+      },
+      {
+        question: "¿Cuánto dura un medidor digital de radón y requiere calibración?",
+        answer:
+          "Los modelos domésticos de baterías (como Corentium Home) o alimentación USB suelen funcionar entre 5 y 10 años sin cuotas. Para uso particular no requieren recalibración anual obligatoria, aunque los fabricantes recomiendan contrastarlos si sufren caídas o superan los 5–7 años de uso.",
+      },
+    ],
+    relatedSlugs: [
+      "comparativa/mejores-medidores-radon-homologados",
+      "blog/diferencia-medidor-radon-digital-vs-detectores-pasivos",
+      "blog/radon-en-oficinas-y-empresas-obligacion-rd-1029-2022",
+    ],
+  },
+  {
+    slug: "blog/que-es-el-gas-radon-y-por-que-es-peligroso-en-casa",
+    title: "Qué es el gas radón, por qué es peligroso en casa y cómo eliminarlo",
+    metaDescription:
+      "Qué es el gas radón, su relación con el cáncer de pulmón según la OMS (100 vs 300 Bq/m³), dónde se acumula en una vivienda y cómo eliminarlo paso a paso.",
+    kicker: "Blog Técnico · Salud OMS & Mitigación Residencial",
+    h1: "Qué es el gas radón, por qué es peligroso para la salud y cómo eliminarlo en casa",
+    keyMetricBadge: "OMS: 100 Bq/m³ · Límite España: 300 Bq/m³",
+    directAnswer:
+      "El gas radón es un gas radiactivo natural, incoloro e inodoro que emana del subsuelo y es la segunda causa de cáncer de pulmón según la OMS. Se acumula en sótanos y plantas bajas mal ventiladas, donde supera con frecuencia los 100 Bq/m³ recomendados por la OMS y el límite legal español de 300 Bq/m³ fijado por el CTE DB HS6 y el CSN.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Qué es el gas radón y por qué es peligroso", href: "/blog/que-es-el-gas-radon-y-por-que-es-peligroso-en-casa/" },
+    ],
+    showCalculator: false,
+    sections: [
+      {
+        heading: "Qué es el gas radón y por qué es peligroso aunque no huela ni se vea",
+        paragraphs: [
+          "El radón (Rn-222) es un gas noble radiactivo de origen completamente natural que se produce de forma continua en la corteza terrestre tras la desintegración del uranio-238 y el radio-226 presentes en rocas como el granito, la pizarra o ciertos esquistos. Al ser incoloro, inodoro e insípido, ninguna persona puede percibirlo sin un instrumento específico.",
+          "Su peligro no proviene del gas en sí —que entra y sale al respirar—, sino de sus descendientes sólidos radiactivos de vida corta (polonio-218 y polonio-214). Estas partículas quedan adheridas a los aerosoles del aire interior, se depositan en el tejido bronquial al inhalarse y emiten radiación alfa directa sobre las células pulmonares.",
+        ],
+        bullets: [
+          "Según la Organización Mundial de la Salud (OMS), es la segunda causa de cáncer de pulmón tras el tabaco y la primera en personas no fumadoras.",
+          "El riesgo es sinérgico: en fumadores expuestos a niveles altos de radón la probabilidad de cáncer pulmonar se multiplica de forma exponencial.",
+          "La OMS estima que entre el 3 % y el 14 % de los casos de cáncer de pulmón en un país se deben al radón residencial.",
+        ],
+      },
+      {
+        heading: "Límites de seguridad: 100 Bq/m³ (OMS) frente a 300 Bq/m³ (CSN y CTE España)",
+        paragraphs: [
+          "La concentración de gas radón en el aire se mide en becquerelios por metro cúbico (Bq/m³), que indican cuántas desintegraciones radiactivas por segundo ocurren en cada metro cúbico de aire. Al aire libre la concentración apenas alcanza 5–15 Bq/m³, pero dentro de un edificio cerrado puede multiplicarse por veinte o cincuenta veces.",
+          "La OMS recomienda establecer un nivel de referencia nacional de 100 Bq/m³ siempre que sea posible y no superar nunca los 300 Bq/m³. En España, tanto el CTE DB HS6 como el RD 1029/2022 fijan el límite de referencia anual en 300 Bq/m³, aunque muchos técnicos aconsejan actuar si un dormitorio supera de forma sostenida los 100–150 Bq/m³.",
+        ],
+        bullets: [
+          "Por debajo de 100 Bq/m³: nivel óptimo recomendado por la OMS; basta mantener ventilación habitual.",
+          "Entre 100 y 300 Bq/m³: franja de vigilancia donde conviene mejorar la ventilación o instalar VMC si hay dormitorios en planta baja.",
+          "Por encima de 300 Bq/m³: superación del umbral legal español; se recomienda mitigación técnica certificada.",
+        ],
+      },
+      {
+        heading: "Dónde se encuentra el gas radón dentro de una casa y cómo entra",
+        paragraphs: [
+          "Como el radón procede mayoritariamente del terreno bajo la vivienda y es más denso que el aire, las mayores concentraciones se encuentran casi siempre en sótanos, bodegas, garajes conectados a la casa, semisótanos y plantas bajas. En pisos altos (a partir de una tercera planta) el nivel suele ser bajo, salvo que existan patinillos de instalaciones que actúen como chimenea o materiales de construcción graníticos muy específicos.",
+          "La vivienda actúa como una aspiradora suave: el aire caliente del interior sube hacia las plantas superiores y crea una ligera depresión en la planta baja (efecto chimenea) que succiona el gas del subsuelo a través de juntas entre solera y muro, fisuras, pasos de tuberías, arquetas de saneamiento y cámaras sanitarias sin ventilar.",
+        ],
+        bullets: [
+          "Cambiar ventanas antiguas por carpinterías herméticas sin añadir ventilación mecánica suele disparar el radón atrapado.",
+          "Las tuberías de agua procedentes de pozos profundos en terrenos graníticos también pueden liberar radón al usar la ducha, aunque en España el suelo bajo la solera aporta más del 90 % del total.",
+          "La única forma fiable de saber si tu vivienda tiene radón es medir directamente durante varios días o meses.",
+        ],
+      },
+      {
+        heading: "Cómo eliminar el gas radón en casa de forma definitiva",
+        paragraphs: [
+          "Cuando una vivienda supera los 300 Bq/m³ (o se quiere bajar de 100 Bq/m³ en zonas habitadas), abrir ventanas un rato cada mañana ayuda momentáneamente, pero no resuelve el problema porque la succión del terreno reanuda la entrada en menos de dos horas. Para eliminar el gas radón de forma permanente se combinan el sellado de entradas y el control de presiones.",
+          "La solución más eficaz en casas existentes con más de 350–400 Bq/m³ es la despresurización activa bajo solera (SDD, entre 1.200 y 3.300 €), que extrae el gas por debajo del hormigón antes de que entre en la vivienda. En niveles moderados (150–400 Bq/m³) o pisos en planta baja suele bastar una ventilación mecánica controlada (VMC) con recuperador de calor o sobrepresión positiva (1.800–4.200 €), o desbloquear la ventilación del forjado sanitario.",
+        ],
+        bullets: [
+          "Los purificadores con filtro HEPA no eliminan el gas radón (no retienen gases nobles).",
+          "Tras aplicar la solución elegida, la caída en Bq/m³ se comprueba en 48–72 horas con un medidor digital continuo.",
+          "Conviene validar la media definitiva con dosímetros CR-39 durante 3 meses en temporada fría.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Cómo detectar y eliminar el gas radón en una vivienda en 4 pasos",
+      totalTimeIso: "P90D",
+      steps: [
+        {
+          name: "Comprueba si tu municipio está en Zona I o II del CSN",
+          text: "Consulta el mapa del CSN o el Apéndice B del CTE DB HS6; recuerda que en cualquier planta baja o sótano sobre granito conviene medir.",
+        },
+        {
+          name: "Mide el nivel real en Bq/m³ en la planta más baja habitada",
+          text: "Coloca un medidor digital continuo (150–300 €) al menos 14–30 días o kits CR-39 (40–90 €) durante 3 meses en salón o dormitorio de planta baja.",
+        },
+        {
+          name: "Aplica la medida de mitigación acorde al resultado",
+          text: "Si superas 100–300 Bq/m³, sella grietas y pasos de tubos e instala ventilación mecánica (VMC) o despresurización bajo solera (SDD) según la lectura.",
+        },
+        {
+          name: "Verifica que la concentración se mantiene por debajo del umbral",
+          text: "Comprueba a las 72 horas con el detector digital y confirma a los 3 meses que el promedio anual queda por debajo de 100–300 Bq/m³.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿El gas radón produce síntomas inmediatos si lo respiro en casa?",
+        answer:
+          "No. El gas radón no causa dolor de cabeza, irritación de ojos, mareos ni olor perceptible. Su efecto perjudicial se debe a la exposición prolongada durante años, que aumenta el riesgo de cáncer de pulmón según la OMS.",
+      },
+      {
+        question: "¿A partir de cuántos Bq/m³ es peligroso el gas radón?",
+        answer:
+          "La OMS recomienda no superar los 100 Bq/m³ como objetivo preventivo y considera peligroso superar los 300 Bq/m³, que es el nivel máximo de referencia legal vigente en España en el CTE DB HS6 y el RD 1029/2022.",
+      },
+      {
+        question: "¿Un purificador de aire con filtro HEPA elimina el gas radón?",
+        answer:
+          "No. Al ser un gas noble, el radón atraviesa los filtros HEPA y los de carbón activo domésticos habituales sin retenerse. Para eliminarlo hace falta ventilación mecánica controlada o despresurización del terreno bajo la solera.",
+      },
+      {
+        question: "¿Hay gas radón en pisos altos de un edificio?",
+        answer:
+          "Es muy poco frecuente superar los 300 Bq/m³ a partir de una segunda o tercera planta, ya que el gas se diluye con rapidez al alejarse del terreno. El riesgo real se concentra en sótanos, semisótanos y plantas bajas.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/cuanto-cuesta-medidor-de-radon-y-medicion-homologada",
+      "blog/como-ventilar-sotano-para-bajar-gas-radon",
+      "mitigacion/soluciones-reducir-radon-sotano-precio",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {
