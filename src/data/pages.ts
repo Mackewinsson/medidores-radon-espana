@@ -1040,6 +1040,571 @@ export const nichePages: NichePageData[] = [
       "comparativa/mejores-medidores-radon-homologados",
     ],
   },
+  {
+    slug: "blog/radon-en-oficinas-y-empresas-obligacion-rd-1029-2022",
+    title: "Radón en oficinas y centros de trabajo: obligaciones legales del RD 1029/2022",
+    metaDescription:
+      "Qué exige el RD 1029/2022 a empresas y oficinas en España: límite de 300 Bq/m³, medición con dosímetros CR-39 ISO/IEC 17025 (85–150 €) y plan de mitigación.",
+    kicker: "Blog Técnico · Prevención Laboral RD 1029/2022",
+    h1: "Radón en oficinas y centros de trabajo: obligaciones legales del RD 1029/2022",
+    keyMetricBadge: "Límite laboral: 300 Bq/m³ · Dosímetros 85 – 150 €",
+    directAnswer:
+      "El Real Decreto 1029/2022 fija un nivel de referencia de 300 Bq/m³ en promedio anual para centros de trabajo en España y obliga a medir en plantas bajas y sótanos situados en municipios de actuación prioritaria del CSN. Una campaña acreditada ISO/IEC 17025 con dosímetros CR-39 cuesta entre 85 y 150 € por puesto, y las soluciones de mitigación oscilan entre 1.250 y 3.500 €.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Radón en oficinas (RD 1029/2022)", href: "/blog/radon-en-oficinas-y-empresas-obligacion-rd-1029-2022/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Evaluación y medición acreditada de radón en oficinas y empresas (RD 1029/2022)",
+      description:
+        "Campaña con detectores pasivos CR-39 analizados bajo ISO/IEC 17025 para servicios de prevención (PRL), locales comerciales, oficinas y naves.",
+      lowPrice: 85,
+      highPrice: 3500,
+      priceCurrency: "EUR",
+      unitText: "punto o actuación",
+      areaServed: ["Galicia", "Madrid Sierra", "Extremadura", "Castilla y León", "Cataluña"],
+    },
+    comparisonTable: {
+      caption: "Escenarios legales del RD 1029/2022 según concentración media anual en el centro de trabajo",
+      headers: [
+        "Nivel anual medido",
+        "Situación normativa",
+        "Obligación para la empresa",
+        "Coste orientativo (€)",
+      ],
+      rows: [
+        {
+          cells: [
+            "< 300 Bq/m³",
+            "Por debajo del nivel de referencia",
+            "Archivar informe ENAC en evaluación de riesgos PRL",
+            "85 – 150 € / detector",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "300 – 600 Bq/m³",
+            "Supera el nivel de referencia (Art. 75)",
+            "Adoptar medidas de ventilación/despresurización y remedir",
+            "1.250 – 3.500 €",
+          ],
+        },
+        {
+          cells: [
+            "> 600 Bq/m³ o dosis > 6 mSv/año",
+            "Exposición persistente tras mitigación",
+            "Notificación al órgano competente y vigilancia dosimétrica",
+            "Según proyecto + control PRL",
+          ],
+        },
+      ],
+      footnote:
+        "Referencia: Real Decreto 1029/2022 (protección de la salud contra los riesgos derivados de la exposición a radiaciones ionizantes) e Instrucción IS-47 del CSN.",
+    },
+    sections: [
+      {
+        heading: "Qué centros de trabajo están obligados a medir gas radón en España",
+        paragraphs: [
+          "El título VII del Real Decreto 1029/2022 traslada la directiva europea Euratom 2013/59 y obliga a los titulares de actividades laborales a estimar el promedio anual de concentración de radón en aire en lugares situados en planta bajo rasante o planta baja dentro de los términos municipales de actuación prioritaria publicados por el Consejo de Seguridad Nuclear (CSN).",
+          "Además, la norma aplica en cualquier lugar de trabajo subterráneo del país (túneles, bodegas, galerías de servicio, aparcamientos cerrados con personal permanente o plantas térmicas) con independencia del municipio donde se encuentre el inmueble.",
+        ],
+        bullets: [
+          "Oficinas a pie de calle, clínicas, comercios y despachos en municipios Zona II del CSN.",
+          "Colegios, residencias, hoteles y edificios administrativos con aulas o despachos en planta baja o semisótano.",
+          "Bodegas, archivos, almacenes logísticos subterráneos y estaciones de bombeo con ocupación habitual.",
+        ],
+      },
+      {
+        heading: "Por qué el Servicio de Prevención (PRL) exige dosímetros pasivos ENAC",
+        paragraphs: [
+          "Aunque un detector electrónico portátil permite detectar picos diarios en una sala de reuniones o en un cuarto de instalaciones, la Inspección de Trabajo y los Servicios de Prevención Ajenos requieren un ensayo integrado de al menos tres meses emitido por un laboratorio acreditado conforme a la norma UNE-EN ISO/IEC 17025.",
+          "Para oficinas diáfanas se suele colocar 1 dosímetro CR-39 cada 100–150 m² y al menos 1 por cada despacho cerrado o zona con ventilación independiente, priorizando el periodo comprendido entre octubre y mayo.",
+        ],
+        bullets: [
+          "Coste medio por detector CR-39 con análisis e informe certificado: 85 – 150 € (IVA aparte).",
+          "Despliegue sin obras: los captadores miden unos 4 cm, no consumen electricidad ni alteran la jornada laboral.",
+          "Plazo habitual de entrega de resultados tras la recogida en oficina: 10 a 15 días hábiles.",
+        ],
+      },
+      {
+        heading: "Cómo actuar si la oficina supera los 300 Bq/m³ antes de una inspección",
+        paragraphs: [
+          "Si el informe supera los 300 Bq/m³, la empresa debe implantar medidas correctoras técnicas en el menor plazo razonable. Ajustar el horario de las climatizadoras (UTA) para aumentar la renovación de aire exterior durante el arranque matinal o presurizar ligeramente el local suele reducir entre un 40 % y un 65 % el radón acumulado durante la noche.",
+          "Cuando la fuente principal entra por juntas de dilatación, pasos de tuberías o soleras en contacto con terreno granítico, la solución definitiva consiste en instalar un sistema de despresurización del terreno (1.250 – 3.500 €) seguido de una nueva campaña de verificación ENAC.",
+        ],
+        bullets: [
+          "Evita apagar por completo la ventilación mecánica los fines de semana si el lunes hay picos de > 500 Bq/m³.",
+          "Documenta las acciones correctoras y conserva los resultados en la evaluación de riesgos laborales.",
+          "Si tras mitigar sigue por encima de 300 Bq/m³, debe estimarse la dosis efectiva anual recibida por los trabajadores.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Protocolo de cumplimiento del RD 1029/2022 para empresas y oficinas",
+      totalTimeIso: "P95D",
+      steps: [
+        {
+          name: "Verificar la zonificación CSN del municipio",
+          text: "Comprueba si el centro de trabajo figura en los municipios de actuación prioritaria del CSN o si cuenta con personal en sótanos o bodegas.",
+        },
+        {
+          name: "Definir los puntos de muestreo en planta baja y sótano",
+          text: "Calcula 1 detector CR-39 por cada zona ocupada o cada 100–150 m² en estancias cerradas durante al menos 3 meses.",
+        },
+        {
+          name: "Analizar en laboratorio ISO/IEC 17025 y mitigar si supera 300 Bq/m³",
+          text: "Incorpora el informe al plan de PRL; si excede 300 Bq/m³, aplica ajuste de ventilación o despresurización y vuelve a certificar.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Qué pasa si mi oficina está en planta baja pero en un municipio de Zona I?",
+        answer:
+          "El RD 1029/2022 prioriza la obligatoriedad en municipios de actuación prioritaria (Zona II del CSN y apéndice de la IS-47) y en todo lugar subterráneo. No obstante, en municipios Zona I de suelos graníticos es recomendable realizar un cribado si existe sótano ocupado o climatización recirculada.",
+      },
+      {
+        question: "¿Sirve un medidor digital Airthings o EcoQube para justificar la evaluación de riesgos laborales?",
+        answer:
+          "Sirve como herramienta interna de diagnóstico rápido y seguimiento tras una obra, pero la normativa española exige mediciones integradas de larga duración realizadas con detectores pasivos analizados por un laboratorio acreditado bajo ISO/IEC 17025.",
+      },
+      {
+        question: "¿Cuántos dosímetros necesita una oficina de 250 m² en planta baja?",
+        answer:
+          "Por lo general entre 3 y 4 detectores pasivos CR-39 (255 – 600 € en total): uno por zona diáfana de hasta 100–150 m² y unidades adicionales en despachos cerrados, archivos ocupados o salas sin ventilación natural directa.",
+      },
+      {
+        question: "¿Es obligatorio medir en una segunda o tercera planta?",
+        answer:
+          "No de forma general. El gas radón penetra desde el subsuelo, por lo que la obligación se concentra en sótanos, semisótanos y plantas bajas en contacto directo con el terreno, salvo edificios con patinillos sin sellar que transporten aire desde sótanos con niveles muy altos.",
+      },
+    ],
+    relatedSlugs: [
+      "normativa/cte-db-hs6-limite-300-bq-m3",
+      "blog/diferencia-medidor-radon-digital-vs-detectores-pasivos",
+      "blog/mapa-radon-espana-municipios-zona-1-y-zona-2",
+    ],
+  },
+  {
+    slug: "blog/diferencia-medidor-radon-digital-vs-detectores-pasivos",
+    title: "Medidor de radón digital vs detectores pasivos CR-39: cuál exige la normativa",
+    metaDescription:
+      "Diferencias reales entre un detector de radón digital (150–300 €) y los dosímetros pasivos CR-39 acreditados ENAC (85–150 €): precisión, plazos y validez CTE DB HS6.",
+    kicker: "Blog Técnico · Equipos vs Certificación ENAC",
+    h1: "Medidor de radón digital vs detectores pasivos CR-39: cuál exige la normativa",
+    keyMetricBadge: "Digital: 150–300 € · CR-39 ENAC: 85–150 €",
+    directAnswer:
+      "Los medidores digitales continuos (150–300 €) ofrecen lecturas horarias rápidas en Bq/m³ para seguimiento doméstico, pero no tienen validez legal por sí solos. Para cumplir el CTE DB HS6 y el RD 1029/2022 en licencias, obras o empresas, la normativa exige detectores pasivos CR-39 expuestos al menos 3 meses y analizados por un laboratorio acreditado ENAC ISO/IEC 17025 (85–150 € por punto).",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Digital vs detectores CR-39", href: "/blog/diferencia-medidor-radon-digital-vs-detectores-pasivos/" },
+    ],
+    showCalculator: true,
+    comparisonTable: {
+      caption: "Comparativa técnica: medidor electrónico continuo vs dosímetro pasivo CR-39 acreditado",
+      headers: [
+        "Criterio técnico",
+        "Medidor digital continuo",
+        "Detector pasivo CR-39 (Lab. ENAC)",
+      ],
+      rows: [
+        {
+          cells: [
+            "Tecnología de detección",
+            "Espectrometría alfa (fotodiodo) o cámara de ionización pulsada",
+            "Plástico de policarbonato de trazas nucleares (CR-39)",
+          ],
+        },
+        {
+          cells: [
+            "Primera lectura útil",
+            "10 minutos a 24 horas (media fiable en 7–30 días)",
+            "Informe tras 90 días de exposición + análisis en laboratorio",
+          ],
+        },
+        {
+          cells: [
+            "Precio en España (€)",
+            "150 – 300 € (equipo reutilizable sin cuotas)",
+            "85 – 150 € por punto de medición (incluye informe)",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Validez CTE DB HS6 / RD 1029/2022",
+            "No válido para certificado oficial",
+            "Sí (laboratorio acreditado UNE-EN ISO/IEC 17025)",
+          ],
+        },
+        {
+          cells: [
+            "Uso óptimo",
+            "Comprobar picos nocturnos, hábitos de ventilación y eficacia tras mitigar",
+            "Licencia de primera ocupación, compraventas y prevención PRL",
+          ],
+        },
+      ],
+      footnote:
+        "Muchos ingenieros combinan ambos: cribado rápido con cámara de ionización durante obras de mitigación y validación legal final con dosímetros CR-39.",
+    },
+    sections: [
+      {
+        heading: "Cómo funciona un medidor digital doméstico y qué precisión ofrece",
+        paragraphs: [
+          "Los detectores digitales fiables comercializados en España —como Airthings Corentium Home (179–209 €), Ecosense EcoQube (189–229 €) o RadonEye RD200 (195–249 €)— utilizan cámaras de difusión pasiva con fotodiodo alfa o cámaras de ionización pulsada calibradas en fábrica en Bq/m³.",
+          "Su gran ventaja es mostrar en tiempo real cómo fluctúa el radón según la presión atmosférica, la lluvia o el cierre de persianas por la noche. En pocas horas identifican si una habitación supera claramente los 300 Bq/m³ o si una reforma ha reducido el problema.",
+        ],
+        bullets: [
+          "Permiten mover el dispositivo entre sótano, salón y dormitorios tras acumular ciclos de 14–30 días.",
+          "Los modelos con cámara de ionización pulsada alcanzan sensibilidad de ~30 cuentas/hora por cada 37 Bq/m³.",
+          "No sufren caducidad anual inmediata, aunque conviene contrastar su deriva cada 3–5 años.",
+        ],
+      },
+      {
+        heading: "Por qué el detector pasivo CR-39 es insustituible ante la administración",
+        paragraphs: [
+          "El detector pasivo CR-39 no lleva pilas ni pantalla. Consiste en una pequeña cápsula con una lámina de polímero sensible a las partículas alfa emitidas al desintegrarse el radón-222 y sus descendientes. Cada impacto deja una traza microscópica que el laboratorio revela químicamente y cuenta por microscopía óptica.",
+          "Debido a su trazabilidad metrológica, cadena de custodia y ausencia de manipulación por parte del usuario durante la muestra, el CTE DB HS6 y el RD 1029/2022 solo aceptan campañas realizadas con detectores pasivos bajo acreditación ISO/IEC 17025.",
+        ],
+        bullets: [
+          "Periodo mínimo estándar en vivienda nueva o laboral: 3 meses (preferiblemente de octubre a mayo).",
+          "Cada punto certificado incluye código de serie único, fecha de apertura/sellado e incertidumbre estadística.",
+          "Imprescindible para certificar obras de protección en municipios Zona I y Zona II.",
+        ],
+      },
+      {
+        heading: "Cuándo conviene comprar un medidor digital, contratar CR-39 o usar ambos",
+        paragraphs: [
+          "Si eres particular preocupado por tu vivienda o acabas de instalar un sistema de despresurización, comprar un equipo digital de 180–230 € resulta la inversión más rentable porque te da control continuo durante años y permite verificar cada noche si la ventilación funciona.",
+          "Por el contrario, si necesitas justificar el CTE DB HS6 ante un ayuntamiento, realizar una evaluación de riesgos laborales en una empresa o documentar una compraventa con validez técnica, debes encargar directamente una campaña de dosímetros CR-39 acreditados (170–300 € para dos puntos en vivienda).",
+        ],
+        bullets: [
+          "Nunca sustituyas un detector de radón por un sensor de calidad de aire CO₂/VOC: no miden radiación alfa.",
+          "En viviendas con lecturas digitales > 250 Bq/m³, confirma la media invernal con un ensayo CR-39.",
+          "Tras una obra SDD, usa el medidor digital las primeras 48 horas y certifica a los 90 días con dosímetro pasivo.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Un medidor digital calibrado mide los mismos Bq/m³ que un CR-39?",
+        answer:
+          "Cuando ambos se colocan en la misma estancia durante 30 a 90 días, los medidores digitales de calidad (Airthings, Ecosense, RadonEye) suelen presentar una desviación inferior al ±10–15 % respecto a un dosímetro CR-39 de laboratorio.",
+      },
+      {
+        question: "¿Puedo descargar un PDF de la app de mi medidor digital y entregarlo al arquitecto?",
+        answer:
+          "Puede servirle como orientación previa para diseñar la solución constructiva, pero el documento oficial del final de obra conforme al CTE DB HS6 y la normativa laboral exige certificado de laboratorio acreditado ISO/IEC 17025 con detectores pasivos.",
+      },
+      {
+        question: "¿Qué pasa si abro un detector pasivo CR-39 antes de los 3 meses?",
+        answer:
+          "Si la cápsula se retira antes de tiempo o se daña su precinto, pierde trazabilidad y el ensayo queda invalidado o con incertidumbre excesiva. Para acortar plazos sin perder fiabilidad en diagnósticos rápidos, usa un monitor digital continuo y reserva el CR-39 para la certificación de 90 días.",
+      },
+    ],
+    relatedSlugs: [
+      "comparativa/mejores-medidores-radon-homologados",
+      "guias/como-medir-radon-en-casa-pasos",
+      "blog/radon-en-oficinas-y-empresas-obligacion-rd-1029-2022",
+    ],
+  },
+  {
+    slug: "blog/mapa-radon-espana-municipios-zona-1-y-zona-2",
+    title: "Mapa de radón en España: cómo saber si tu municipio es Zona I o Zona II",
+    metaDescription:
+      "Cómo consultar el mapa de potencial de radón del CSN y el Apéndice B del CTE DB HS6 en España: diferencias entre Zona I y Zona II y costes de medición en €.",
+    kicker: "Blog Técnico · Cartografía CSN & Apéndice B CTE",
+    h1: "Mapa de radón en España: cómo saber si tu municipio es Zona I o Zona II",
+    keyMetricBadge: "CSN Zona I vs II · > 1.700 municipios en riesgo",
+    directAnswer:
+      "El mapa oficial del CSN y el Apéndice B del CTE DB HS6 clasifican los municipios españoles en Zona I y Zona II según su potencial de radón superior a 300 Bq/m³. Galicia, Sierra de Madrid, Extremadura y el oeste de Castilla y León concentran el mayor riesgo: allí la medición acreditada (85–150 €/punto) y la barrera o extracción (1.200–3.300 €) resultan prioritarias.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Mapa de radón Zona I y II", href: "/blog/mapa-radon-espana-municipios-zona-1-y-zona-2/" },
+    ],
+    showCalculator: true,
+    comparisonTable: {
+      caption: "Comparativa entre municipios Zona I, Zona II y fuera de anexo en el CTE DB HS6",
+      headers: [
+        "Clasificación municipal",
+        "Criterio geológico CSN",
+        "Exigencia CTE DB HS6 (obra nueva)",
+        "Impacto en centros de trabajo (RD 1029/2022)",
+      ],
+      rows: [
+        {
+          cells: [
+            "Zona II (Riesgo alto)",
+            "Percentil 90 > 300 Bq/m³ (granitos, uranio superficial)",
+            "Barrera antirradón + espacio de contención ventilado o SDD",
+            "Medición obligatoria en planta baja y bajo rasante",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Zona I (Riesgo moderado)",
+            "Percentil 90 entre 100 y 300 Bq/m³",
+            "Barrera de protección frente al radón o cámara ventilada",
+            "Recomendada medición en sótanos y locales poco ventilados",
+          ],
+        },
+        {
+          cells: [
+            "Fuera de Zona I / II",
+            "Suelos sedimentarios/calizos de baja emanación",
+            "Sin exigencia constructiva HS6 específica (salvo locales subterráneos)",
+            "Obligatorio medir solo si hay puestos de trabajo subterráneos",
+          ],
+        },
+      ],
+      footnote:
+        "Incluso en municipios sin clasificación II pueden darse viviendas puntuales > 300 Bq/m³ sobre fallas fracturadas o rellenos con áridos graníticos.",
+    },
+    sections: [
+      {
+        heading: "Qué distingue a un municipio de Zona I de otro de Zona II en el CTE",
+        paragraphs: [
+          "El Consejo de Seguridad Nuclear elaboró la cartografía de potencial de radón tras cruzar más de 12.000 mediciones reales en viviendas con la radiometría natural de rayos gamma (proyecto MARNA) y la litología del Instituto Geológico y Minero (IGME).",
+          "A partir de esos datos, el Apéndice B del CTE DB HS6 agrupa los municipios españoles en dos niveles de exigencia. En Zona I (por ejemplo buena parte de Barcelona provincia, Asturias o áreas del Pirineo y Andalucía oriental) basta interponer una barrera de protección o cámara ventilada; en Zona II (la mayor parte de Galicia, Sierra Noroeste de Madrid, Cáceres, Salamanca, Ávila o Zamora) se exige barrera combinada con espacio de contención ventilado o despresurización.",
+        ],
+        bullets: [
+          "Más del 70 % de los municipios de Galicia figuran en Zona II, con picos frecuentes por encima de 600 Bq/m³.",
+          "En la Comunidad de Madrid destacan municipios de la sierra granítica como Torrelodones, Galapagar, Collado Villalba, Colmenar Viejo o San Lorenzo de El Escorial.",
+          "En Cataluña hay municipios Zona I y II en el Maresme, La Selva, Vallès Oriental, Girona y comarcas pirenaicas.",
+        ],
+      },
+      {
+        heading: "Cómo comprobar tu municipio en 3 minutos antes de comprar o reformar",
+        paragraphs: [
+          "La forma oficial más rápida es consultar el listado alfabético por provincia en el Apéndice B del Documento Básico HS6 del CTE o revisar el visor cartográfico público del Consejo de Seguridad Nuclear introduciendo el código postal o término municipal.",
+          "Si estás valorando comprar un chalet o rehabilitar una casa de pueblo en una comarca granítica, no te fíes únicamente de la etiqueta del municipio colindante: la permeabilidad del suelo cambia en pocos cientos de metros según el espesor de la tierra vegetal o la presencia de roca fisurada bajo la cimentación.",
+        ],
+        bullets: [
+          "Comprueba primero la provincia y término municipal exacto en el Apéndice B del CTE DB HS6.",
+          "Verifica la Instrucción IS-47 del CSN si la consulta afecta a un local comercial o centro de trabajo.",
+          "En viviendas existentes, realiza una medición directa (150–300 € equipo digital o 170–300 € campaña ENAC).",
+        ],
+      },
+      {
+        heading: "Por qué dos casas de la misma calle tienen concentraciones distintas",
+        paragraphs: [
+          "El mapa municipal indica probabilidad estadística, no el dato exacto dentro de tu salón. Dos chalets idénticos en la misma urbanización pueden marcar 95 Bq/m³ y 480 Bq/m³ respectivamente debido a grietas en la solera, forjados sanitarios sin rejillas, tiro térmico de la calefacción o ventanas recién sustituidas por carpintería hermética.",
+          "Por ello, tanto la OMS como los técnicos de edificación recomiendan medir directamente cada vivienda en planta baja o sótano en lugar de asumir el nivel por el código postal.",
+        ],
+        bullets: [
+          "Las reformas energéticas (ventanas PVC/climalit y SATE) sin ventilación mecánica suelen duplicar el radón interior.",
+          "Los sótanos convertidos en despacho o gimnasio presentan riesgo mayor por contacto directo con muros enterrados.",
+          "Si superas los 300 Bq/m³, la mitigación localizada cuesta de 1.200 a 3.300 € con garantía de reducción.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Cómo comprobar si tu vivienda o local necesita medición y protección frente al radón",
+      totalTimeIso: "PT15M",
+      steps: [
+        {
+          name: "Localiza tu municipio en el Apéndice B del CTE DB HS6",
+          text: "Busca tu provincia y comprueba si el término municipal aparece listado como Zona I o Zona II de radón.",
+        },
+        {
+          name: "Revisa el visor del CSN si se trata de un centro de trabajo",
+          text: "Confirma si pertenece a los términos de actuación prioritaria según la Instrucción IS-47 del CSN.",
+        },
+        {
+          name: "Mide en planta baja o sótano durante otoño-invierno",
+          text: "Coloca un medidor digital continuo (30 días) o dosímetros CR-39 acreditados (3 meses) para conocer tu cifra real en Bq/m³.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "Si mi municipio no aparece en Zona I ni Zona II, ¿estoy libre de radón?",
+        answer:
+          "La probabilidad de superar los 300 Bq/m³ es baja, pero no nula. En viviendas con sótanos muy estancos, pozos interiores o rellenos con grava granítica conviene realizar al menos un cribado básico si hay estancias habitadas bajo rasante.",
+      },
+      {
+        question: "¿Puedo consultar el mapa del CSN por calle o parcela catastral?",
+        answer:
+          "El visor del CSN ofrece la zonificación por municipio y cuadrículas geográficas de 10×10 km con porcentaje de viviendas que superan los 300 Bq/m³. No sustituye a la medición puntual dentro del edificio.",
+      },
+      {
+        question: "¿Qué diferencia de coste tiene construir en Zona I frente a Zona II?",
+        answer:
+          "En obra nueva, añadir una membrana antirradón certificada en Zona I supone unos 12–22 €/m², mientras que incorporar un sistema completo de despresurización o cámara ventilada exigido en Zona II suele añadir entre 1.400 y 3.200 € al presupuesto total de la vivienda.",
+      },
+    ],
+    relatedSlugs: [
+      "zonas/galicia",
+      "zonas/madrid",
+      "zonas/cataluna",
+    ],
+  },
+  {
+    slug: "blog/como-ventilar-sotano-para-bajar-gas-radon",
+    title: "Cómo bajar el gas radón en un sótano o planta baja: ventilación y despresurización",
+    metaDescription:
+      "Cómo reducir el gas radón en sótanos y plantas bajas por debajo de 300 Bq/m³: comparación entre ventilación natural, VMC con recuperador (1.800–4.200 €) y despresurización SDD (1.200–3.300 €).",
+    kicker: "Blog Técnico · Mitigación en Sótanos y Plantas Bajas",
+    h1: "Cómo bajar el gas radón en un sótano o planta baja: ventilación y despresurización",
+    keyMetricBadge: "Reducción hasta 95 % · Coste 1.200 – 3.300 €",
+    directAnswer:
+      "Abrir ventanas solo reduce el gas radón de forma temporal; en sótanos y plantas bajas con más de 300 Bq/m³, la despresurización del terreno (SDD) logra reducciones del 80 % al 95 % por 1.200–3.300 €. Como complemento, la ventilación mecánica controlada con recuperador de calor (1.800–4.200 €) rebaja la concentración entre un 50 % y un 75 % de manera continua.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      { label: "Cómo bajar el radón en sótano", href: "/blog/como-ventilar-sotano-para-bajar-gas-radon/" },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Instalación de sistemas de mitigación y despresurización de radón en sótanos",
+      description:
+        "Estudio de depresión bajo solera, arqueta de extracción SDD, sellado de pasos de instalaciones y ventilación mecánica con verificación en Bq/m³.",
+      lowPrice: 1200,
+      highPrice: 4200,
+      priceCurrency: "EUR",
+      unitText: "vivienda",
+      areaServed: ["Galicia", "Madrid Sierra", "Extremadura", "Castilla y León", "Cataluña"],
+    },
+    comparisonTable: {
+      caption: "Eficacia y precio real en España de las técnicas para bajar el radón en sótanos",
+      headers: [
+        "Técnica aplicada",
+        "Reducción esperada (%)",
+        "Precio llave en mano (€)",
+        "Cuándo elegirla",
+      ],
+      rows: [
+        {
+          cells: [
+            "Ventilación natural cruzada",
+            "15 – 35 % (temporal)",
+            "0 €",
+            "Solo picos puntuales < 200 Bq/m³ en meses templados",
+          ],
+        },
+        {
+          cells: [
+            "Sellado elástico de juntas y pasos de tubería",
+            "15 – 30 %",
+            "350 – 850 €",
+            "Complemento previo a un sistema de extracción",
+          ],
+        },
+        {
+          cells: [
+            "Ventilación Mecánica Controlada (VMC / flujo simple o doble)",
+            "50 – 75 %",
+            "1.800 – 4.200 €",
+            "Niveles de 250–600 Bq/m³ con problemas de condensación",
+          ],
+        },
+        {
+          cells: [
+            "Despresurización activa del terreno (SDD)",
+            "80 – 95 %",
+            "1.200 – 3.300 €",
+            "Lecturas > 400 Bq/m³ o solera sobre granito",
+          ],
+          highlighted: true,
+        },
+      ],
+      footnote:
+        "El consumo eléctrico típico de un ventilador SDD continuo de 40–65 W ronda los 65–110 € anuales.",
+    },
+    sections: [
+      {
+        heading: "Por qué abrir las ventanas no resuelve el radón en un sótano",
+        paragraphs: [
+          "Ventilar abriendo ventanas durante 20 minutos diluye temporalmente el aire interior, pero en cuanto se cierran las carpinterías el efecto chimenea de la vivienda —aire caliente que asciende por la escalera y crea depresión en el sótano— vuelve a succionar gas radón del subsuelo en menos de dos horas.",
+          "Además, en invierno en zonas frías como la Sierra de Madrid, Galicia interior o Castilla y León, mantener ventanas abiertas en un sótano resulta incompatible con el confort térmico y dispara el gasto en calefacción.",
+        ],
+        bullets: [
+          "La concentración nocturna con ventanas cerradas suele duplicar o triplicar la lectura medida a mediodía.",
+          "Los purificadores con filtro HEPA no eliminan el gas radón (solo retienen parte de los aerosoles sólidos, no el gas noble).",
+          "Si tienes más de 300 Bq/m³, necesitas equilibrar presiones frente al terreno, no solo ventilar a ratos.",
+        ],
+      },
+      {
+        heading: "Cómo funciona la despresurización del terreno (SDD) paso a paso",
+        paragraphs: [
+          "La despresurización sub-solera (SDD) es el método de referencia en ingeniería cuando el sótano supera los 300–500 Bq/m³. Consiste en perforar un punto estratégico de la solera para crear una pequeña arqueta de succión en la capa de grava, conectada mediante tubería estanca de PVC de Ø 110–125 mm hasta el exterior.",
+          "Un extractor centrífugo en línea de bajo consumo mantiene una presión negativa constante bajo la cimentación: de este modo, el gas radón del suelo es aspirado antes de entrar en la vivienda y expulsado por encima de la cubierta o lejos de ventanas.",
+        ],
+        bullets: [
+          "Reducción habitual verificada: del 80 % al 95 % (bajando viviendas de 1.200 Bq/m³ a menos de 80 Bq/m³).",
+          "Ejecución limpia en 1 o 2 días de trabajo sin levantar todo el pavimento del sótano.",
+          "Se completa sellando grietas perimetrales, arquetas interiores y pasos de fontanería con masilla de poliuretano.",
+        ],
+      },
+      {
+        heading: "Cuándo conviene instalar ventilación mecánica (VMC) o sobrepresión positiva",
+        paragraphs: [
+          "Cuando la vivienda ya cuenta con forjado sanitario ventilado obstruido o cuando el radón ronda entre 250 y 550 Bq/m³ acompañado de humedad por condensación, los sistemas de ventilación mecánica controlada (VMC) de doble flujo o de insuflación positiva (PIV) ofrecen doble beneficio.",
+          "Al insuflar aire filtrado y precalentado en la planta habitable se genera una ligera sobrepresión interior de pocos pascales que frena la entrada del gas desde el subsuelo y mejora la calidad del aire interior (CO₂ y humedad).",
+        ],
+        bullets: [
+          "Los recuperadores de calor descentralizados (push-pull) son útiles en sótanos sin falsos techos para conductos.",
+          "Revisa primero si el forjado sanitario tiene respiraderos tapados: reabrirlos o motorizarlos cuesta menos de 1.100 €.",
+          "Verifica siempre la bajada real con un medidor digital a las 72 horas y certifica a los 90 días con CR-39.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Plan de actuación para bajar el radón de un sótano por debajo de 100–300 Bq/m³",
+      totalTimeIso: "P14D",
+      steps: [
+        {
+          name: "Mide el nivel base real y revisa humedades o arquetas",
+          text: "Registra al menos 14 días con medidor continuo en el sótano cerrado y localiza grietas, desagües sin sifón o pasos de tubos.",
+        },
+        {
+          name: "Realiza prueba de succión o elige técnica (SDD vs VMC)",
+          text: "Por encima de 400 Bq/m³ prioriza una arqueta de despresurización bajo solera; entre 200 y 400 Bq/m³ valora VMC o ventilación de forjado.",
+        },
+        {
+          name: "Sella vías preferentes y verifica la caída en Bq/m³",
+          text: "Aplica selladores de poliuretano en juntas y comprueba con el detector digital que la media cae por debajo de 100–300 Bq/m³.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Un extractor de baño normal en el sótano sirve para sacar el gas radón?",
+        answer:
+          "No es recomendable. Un extractor de baño genera depresión dentro del propio sótano: al extraer aire interior hacia fuera, la casa compensa ese vacío aspirando todavía más gas radón a través de la solera y los muros enterrados.",
+      },
+      {
+        question: "¿Cuánto tarda en bajar el radón tras encender un sistema SDD?",
+        answer:
+          "El descenso suele ser muy rápido: en las primeras 24 a 48 horas de funcionamiento continuo, los medidores digitales ya registran caídas superiores al 70–85 % respecto al nivel previo.",
+      },
+      {
+        question: "¿Cuánto consume al año un sistema de mitigación de radón?",
+        answer:
+          "Un ventilador tubular específico para extracción de radón consume entre 35 y 65 W en continuo, lo que supone aproximadamente entre 65 y 110 € al año en electricidad según la tarifa contratada.",
+      },
+    ],
+    relatedSlugs: [
+      "mitigacion/soluciones-reducir-radon-sotano-precio",
+      "guias/como-medir-radon-en-casa-pasos",
+      "zonas/madrid",
+    ],
+  },
 ];
 
 export function getPageBySlug(slug: string): NichePageData | undefined {

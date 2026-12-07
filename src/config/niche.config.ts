@@ -80,10 +80,11 @@ export const nicheConfig = {
     ] satisfies CalculatorOption[],
   },
   navLinks: [
-    { label: "Comparativa Medidores", href: "/comparativa/mejores-medidores-radon-homologados/" },
-    { label: "Normativa CTE HS6", href: "/normativa/cte-db-hs6-limite-300-bq-m3/" },
+    { label: "Comparativa", href: "/comparativa/mejores-medidores-radon-homologados/" },
+    { label: "Normativa HS6", href: "/normativa/cte-db-hs6-limite-300-bq-m3/" },
     { label: "Cómo Medir", href: "/guias/como-medir-radon-en-casa-pasos/" },
-    { label: "Mitigación Sótano", href: "/mitigacion/soluciones-reducir-radon-sotano-precio/" },
+    { label: "Mitigación", href: "/mitigacion/soluciones-reducir-radon-sotano-precio/" },
     { label: "Galicia (CSN)", href: "/zonas/galicia/" },
+    { label: "Blog", href: "/blog/" },
   ],
 };
